@@ -1,0 +1,6 @@
+{
+  "name": "Harsh Digital Studio",
+  "description": "Premium Awwwards-level agency website for Harsh Digital Studio (HDS). AI-powered digital marketing, websites, branding, and automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
